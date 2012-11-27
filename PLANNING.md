@@ -1,5 +1,5 @@
 # A faire
-* trouvez des jeux de données (au moins 4) et regarder à quelle technologie il convient le mieux
+* trouvez des jeux de données (au moins 4) et regarder à quelle technologie convient le mieux
 * découvrir les technologies de stockage (stores...)
 * découvrir technologies pour interface graphique
 * faire un modèle d'archi pour l'application
