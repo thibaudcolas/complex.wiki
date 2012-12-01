@@ -16,6 +16,7 @@
 
 * avoir tous les jeux de données ( on a ISF, liste des populations,...) voir sur site insee
 * avoir les technologies ( toutes )
+ comparatif JENA-SESAME : http://francart.fr/rdf-sesame-jena-comparaison-des-fonctionnalites/
 * faire un diagramme de use case
 * faire un planning
 * finir tp 1 
