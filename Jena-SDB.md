@@ -105,7 +105,7 @@ Ou encore avec une configuration directe de JDBC :
         
         JDBC.loadDriverMySQL();
         String jdbcURL = "jdbc:mysql://instance33931.db.xeround.com:15462/jena-sdb"; 
-        SDBConnection conn = new SDBConnection(jdbcURL, "sdb-user", "complex") ; 
+        SDBConnection conn = new SDBConnection(jdbcURL, "your-login", "your-password") ; 
 
         // Make store from connection and store description. 
         Store store = SDBFactory.connectStore(conn, storeDesc) ;
