@@ -30,8 +30,8 @@ export PATH=$SDBROOT/bin:$PATH
 # Chemin vers le connecteur JDBC à utiliser.
 export SDB_JDBC=$SDBROOT/mysql-connector-java-5.1.22-bin.jar
 # Login et mot de passe d'un utilisateur ayant les droits sur la base de données qu'on utilisera.
-export SDB_USER=""
-export SDB_PASSWORD=""
+export SDB_USER="USER_LOGIN"
+export SDB_PASSWORD="USER_PASSWORD"
 ```
 
 ### Configuration et remplissage de la base SDB ###
