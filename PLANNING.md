@@ -22,3 +22,16 @@
 * finir tp 1 
 
 # Fait
+
+(Brouillon)
+- Application Play! sur Heroku
+
+- PASSIM sur Jena SDB sur Xeround
+- ISF sur Jena D2RQ sur ClearDB
+- GeoNames sur Jena TDB sur Heroku
+- INSEE + sameAs sur Sail sur Neo4J
+
+- Ontologies en mémoire
+
+- Données restantes : musées, évènements, monuments
+- Stockages restants : Mongo, Hadoop, JustOneDB, PostgreSQL
