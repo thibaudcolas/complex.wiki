@@ -2,9 +2,12 @@
 
 ### Mathilde
 + étape 1 : travail sur TDB + régions ou départements INSEE
+
 ### Thibaud
 + étape 1 : travail sur passim + SDB
+
 ## A faire
+
 +  étape 4 : faire une interface graphique 
      + choisir une technologie 
 +  étape  1 : réalisation du stockage de chacune des données
