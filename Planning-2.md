@@ -2,6 +2,7 @@
 
 ### Mathilde
 + étape 1 : travail sur TDB + régions ou départements INSEE
++ étape 1 : travail sur D2RQ + communes INSEE + ISF
 
 ### Thibaud
 + étape 1 : travail sur passim + SDB
