@@ -21,7 +21,7 @@ Tout d'abord, pour [créer une application](http://www.playframework.org/documen
 
 ### Import du projet existant ###
 
-On utilise tout d'abord `git clone git@github.com:masalthunlass/complex.git` pour récupérer les sources du projet. Une fois toute la hiérarchie du code téléchargée, tout est fin prêt pour être lancé.
+On utilise tout d'abord `git clone https://github.com/masalthunlass/complex.git` pour récupérer les sources du projet. Une fois toute la hiérarchie du code téléchargée, tout est fin prêt pour être lancé.
 
 Il faut ensuite aller dans le dossier du projet `cd NOM_PROJET` puis de nouveau lancer `play` pour accéder à la console Play!, qui va servir à gérer notre processus de développement.
 
