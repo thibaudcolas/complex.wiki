@@ -1,0 +1,1 @@
++ conflit bibliothèques jena 2.7 et d2rq-server pour TDB et d2rq ensemble
