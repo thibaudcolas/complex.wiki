@@ -2,7 +2,7 @@
 
 [D2RQ](http://d2rq.org/) est un système permettant d'accéder aux données d'une base relationnelle (MySQL, PostgreSQL, Oracle, etc) sous forme de triplets RDF avec SPARQL.
 
-Dans notre cas, nous utilisons une base de données PostgreSQL hébergée sur [Heroku Postgres](https://postgres.heroku.com/). Cette base héberge les données de l'[ISF](http://www.impots.gouv.fr/portal/dgi/public/particuliers.impot?espId=1&pageId=part_isf&impot=ISF&sfid=50), qui y ont été importées après avoir été converties depuis du CSV. Plus spécifiquement, cette base contient le nombre de foyers imposables et le montant des impositions pour l'ISF des communes françaises habitées par plus de 50 foyers imposables, ce sur les années 2008, 2009 et 2010. [Source des données](http://www.nosdonnees.fr/package/isf2009)
+Dans notre cas, nous utilisons une base de données PostgreSQL hébergée sur [Heroku Postgres](https://postgres.heroku.com/). Cette base héberge les données de l'[ISF](http://www.impots.gouv.fr/portal/dgi/public/particuliers.impot?espId=1&pageId=part_isf&impot=ISF&sfid=50), qui y ont été importées après avoir été converties depuis du CSV. Plus spécifiquement, cette base contient le nombre de foyers imposables et le montant des impositions pour l'ISF des communes françaises habitées par plus de 50 foyers imposables, ce sur les années 2008, 2009 et 2010. [Source des données](http://www.nosdonnees.fr/package/isf2009).
 
 Au total, on héberge ainsi 1'200 lignes, soit 6Mo.
 
