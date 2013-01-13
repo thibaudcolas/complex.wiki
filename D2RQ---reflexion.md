@@ -7,5 +7,3 @@ travail avec les données ISF et communes de l'INSEE en .csv données par I. Mou
 [fichier de mapping D2RQ](https://docs.google.com/document/d/10fm0RLJQFVStK6Mj2IXvmDMfv3kAWUTSuiHncJ8DRsU/edit)
 
 [documentatin d2rq](http://d2rq.org/d2rq-language#example-database)
-REMARQUES : conflit entre bibliothèques nécessaires à TDB et celle de D2RQ.
-en recherche de solutions.
