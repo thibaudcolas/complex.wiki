@@ -1,0 +1,1 @@
+[opération sur les modèles ](http://web-semantique.developpez.com/tutoriels/jena/introduction-rdf/#LIX)
