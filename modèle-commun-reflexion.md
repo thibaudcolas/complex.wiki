@@ -6,4 +6,4 @@
 
 [Jena Ontology](http://jena.apache.org/documentation/ontology/index.html)
 
-[ModelFactory](http://jena.apache.org/documentation/javadoc/jena/com/hp/hpl/jena/rdf/model/ModelFactory.html)
+[documentation ModelFactory (Apache Jena)](http://jena.apache.org/documentation/javadoc/jena/com/hp/hpl/jena/rdf/model/ModelFactory.html)
