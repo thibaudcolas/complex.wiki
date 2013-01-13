@@ -3,3 +3,5 @@
 [documentation Model (Apache Jena)](http://jena.apache.org/documentation/javadoc/jena/com/hp/hpl/jena/rdf/model/Model.html)
 
 [documentation OntModel (Apache Jena)](http://jena.apache.org/documentation/javadoc/jena/com/hp/hpl/jena/ontology/OntModel.html)
+
+[Jena Ontology](http://jena.apache.org/documentation/ontology/index.html)
