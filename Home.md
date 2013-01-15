@@ -1,5 +1,11 @@
 # Complex — Wiki #
 
+## Objectif ##
+
+Application web de benchmark de systèmes de stockage RDF.
+
++ [Spécifications](https://github.com/masalthunlass/complex/wiki/Specifications)
+
 ## Organisation ##
 
 + [Sujet](http://www.lirmm.fr/~mougenot/Enseignement/GMIN332/Projet/gmin332_projet_part2.pdf)
