@@ -4,7 +4,7 @@
 
 __Application web de benchmark de systèmes de stockage RDF.__
 
-+ [Spécifications](https://github.com/masalthunlass/complex/wiki/Specifications)
++ [Spécifications](https://github.com/masalthunlass/complex/wiki/Sp%C3%A9cifications)
 
 ## Organisation ##
 
