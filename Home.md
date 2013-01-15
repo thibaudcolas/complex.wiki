@@ -2,7 +2,7 @@
 
 ## Objectif ##
 
-Application web de benchmark de systèmes de stockage RDF.
+__Application web de benchmark de systèmes de stockage RDF.__
 
 + [Spécifications](https://github.com/masalthunlass/complex/wiki/Specifications)
 
