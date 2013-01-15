@@ -1,6 +1,6 @@
 # Jena SDB : stockage de RDF dans une BD relationnelle #
 
-[Jena SDB](https://jena.apache.org/documentation/sdb/) est un solution de persistance pour les modèles RDF de Jena stockant les triplets dans une base de données relationnelle classique.
+[Jena SDB](https://jena.apache.org/documentation/sdb/) est une solution de persistance pour les modèles RDF de Jena stockant les triplets dans une base de données relationnelle classique.
 
 Dans notre infrastructure, on utilise la base de données cloud [Xeround](http://xeround.com/), basée sur MySQL [avec un moteur propre](http://xeround.com/developers/mysql-cloud-db-technical-whitepaper/), hébergée sur les serveurs islandais de [GreenQloud](http://greenqloud.com/).
 
