@@ -1,4 +1,4 @@
- ### Donnez villes de plus de x habitants qui possèdent plus de  x menages assujettis à l'ISF en 2010  ###
+#### Donnez villes de plus de x habitants qui possèdent plus de  x menages assujettis à l'ISF en 2010 #### 
 
 ```
 SELECT DISTINCT ?ville
@@ -15,7 +15,7 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 }
 ```
 
- ### Quelle ville possède le plus haut impôt moyen pour ses habitants assujettis à l'ISF ?  ###
+####  Quelle ville possède le plus haut impôt moyen pour ses habitants assujettis à l'ISF ?  #### 
 
 ```
 SELECT DISTINCT ?ville
@@ -37,7 +37,7 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 }
 ```
 
-### Donnez Départements qui ont des  villes de plus de x habitants qui possèdent plus de  x menages assujettis à l'ISF en 2010 ###
+####  Donnez Départements qui ont des  villes de plus de x habitants qui possèdent plus de  x menages assujettis à l'ISF en 2010 #### 
 
 ```
 SELECT DISTINCT ?dep
