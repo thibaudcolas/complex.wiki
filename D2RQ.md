@@ -161,3 +161,27 @@ public class TestD2 {
 
 [https://postgres.heroku.com/dataclips/hobmwgvsxysbtxmoficflweafqha](https://postgres.heroku.com/dataclips/hobmwgvsxysbtxmoficflweafqha)
 
+## insertion données ISF dans base de données postgresql (localement) ##
+les données des ménages assujettis à l'ISF pour les années 2003 à 2010 sont disponibles au format csv.
+le fichier isf.sql créé la table IMPOT  et insère ces données (voir ci-dessous).
+
+_creation table_
+
+```
+CREATE TABLE IMPOT (
+  CodeINSEE char(10),
+  NbRedevables integer,
+  PatrimoineMoyen integer,
+  ImpotMoyen integer,
+  Annee integer,
+  PRIMARY KEY (CodeINSEE, Annee)
+);
+```
+
+_insertion_
+
+```
+    COPY IMPOT
+    FROM 'chemin_vers_isf_annee.csv'
+    WITH  DELIMITER  AS  E'\t';
+```
