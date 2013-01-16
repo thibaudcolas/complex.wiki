@@ -30,9 +30,12 @@
 + ISF (CSV / SQL contenant les codes communes INSEE)
 + PASSIM (RDF interconnecté aux régions / départements / communes)
 + TAWeb
+
 # Technique
+
 + J2EE 5
-+ 
++ Tomcat
+
 # Tâches
 
 ## NoSQL
