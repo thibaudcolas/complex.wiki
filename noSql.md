@@ -3,6 +3,9 @@
 #### général
 [Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
+[RDF storages vs. other NoSQL storages]
+(http://answers.semanticweb.com/questions/723/rdf-storages-vs-other-nosql-storages)
+
 _DB2_ ( >> propriétaire ! )
 
 [IBM DB2 nosql] (http://www-01.ibm.com/software/data/db2/linux-unix-windows/nosql-support.html)
