@@ -21,3 +21,5 @@ _A Project Voldemort storage layer for TDB_
 
  Does Project Voldemort work as storage for TDB?  
 [Running TDB on a cloud storage system] (http://seaborne.blogspot.fr/2009/12/running-tdb-on-cloud-storage-system.html)
+
+[tdb](http://jena.apache.org/documentation/tdb/architecture.html)
