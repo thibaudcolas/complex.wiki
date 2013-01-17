@@ -1,7 +1,7 @@
 ## Recherche de solutions pour obtenir un Jena Model à partir d'un stockage noSql
 
 #### général
-
+[Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
 
 #### HBase
