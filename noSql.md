@@ -4,6 +4,7 @@
 [Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
 [DB2-RDF ](https://www.ibm.com/developerworks/mydeveloperworks/blogs/nlp/entry/db2_rdf_nosql_graph_support13?lang=en)
+
 [DB2-RDF pdf](https://docs.google.com/viewer?a=v&q=cache:67AQ6gxDx7kJ:https://www.ibm.com/developerworks/mydeveloperworks/blogs/nlp/resource/DB2_NoSQLGraphStore.pdf+&hl=fr&gl=fr&pid=bl&srcid=ADGEEShM6IwD68GXsfM4XqJARoo-dxvgNS_oCiILsujWhPsYX2zyzVY728ihvhPz8TAjYrhdpvKN1KvNsJuvVGL-V4CouFnmYbT8uYGrKKc99uiTTVJ4D9JM3mpvx7QjnFjuTGHas7uk&sig=AHIEtbRxJHVeONUso9j5rLHIuV0e6VQ1PA)
 
 
