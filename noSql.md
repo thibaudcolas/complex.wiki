@@ -1,6 +1,8 @@
 ## Recherche de solutions pour obtenir un Jena Model à partir d'un stockage noSql
 
 #### général
+[Jena on key-value store?](http://www.mail-archive.com/jena-users@incubator.apache.org/msg01212.html)
+
 [Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
 article en lien avec TDB-V et Jena
