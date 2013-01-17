@@ -15,7 +15,9 @@ _Extension HBase_
 [Hbase-rdf](https://github.com/castagna/hbase-rdf) ??
 
 #### Voldemort
-__A Project Voldemort storage layer for TDB__
+_A Project Voldemort storage layer for TDB_
+
 [https://github.com/afs/TDB-V](https://github.com/afs/TDB-V)
+
  Does Project Voldemort work as storage for TDB?  
 [Running TDB on a cloud storage system] (http://seaborne.blogspot.fr/2009/12/running-tdb-on-cloud-storage-system.html)
