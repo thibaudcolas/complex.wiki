@@ -2,7 +2,7 @@
 
 #### général
 
-[Est-ce que Jena peut être utilisé avec des systèmes noSQL ?] (https://issues.apache.org/jira/browse/JENA-215)
+
 
 #### HBase
 
