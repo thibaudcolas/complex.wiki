@@ -1,1 +1,1 @@
-[cours Mme Mougenot  lien avec optimisation](www.lirmm.fr/~mougenot/Enseignement/GMIN332/RDF_Store/gmin332_c6.pdf)
+[cours Mme Mougenot  lien avec optimisation](www.lirmm.fr/~mougenot/Enseignement/GMIN332/RDF_Store/)
