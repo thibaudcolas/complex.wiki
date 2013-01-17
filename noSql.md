@@ -3,6 +3,8 @@
 #### général
 [Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
+[DB2-RDF ](https://www.ibm.com/developerworks/mydeveloperworks/blogs/nlp/entry/db2_rdf_nosql_graph_support13?lang=en)
+
 [Simple tutorial: Linked Data – the NoSQL driver? ] (http://zitnik.si/wordpress/2012/06/05/simple-tutorial-linked-data-the-nosql-driver/)
 
 
