@@ -16,5 +16,5 @@ _Extension HBase_
 
 #### Voldemort
 
- A key-value store can be used as the storage layer for TDB. 
+ Does Project Voldemort work as storage for TDB?  
 [Running TDB on a cloud storage system] (http://seaborne.blogspot.fr/2009/12/running-tdb-on-cloud-storage-system.html)
