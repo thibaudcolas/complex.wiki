@@ -2,4 +2,4 @@
 
 #### HBase
 
-[HBase Graph for Jena ](http://cs.utdallas.edu/semanticweb/HBase-Extension/hbase-extension.html)
+[HBase extension for Jena ](http://cs.utdallas.edu/semanticweb/HBase-Extension/hbase-extension.html) >> introuvable
