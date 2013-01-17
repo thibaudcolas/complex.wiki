@@ -3,6 +3,8 @@
 #### général
 [Storing RDF in Wide-Column Databases (Cassandra, HBase)] (http://nosql.mypopescu.com/post/3600836797/storing-rdf-in-wide-column-databases-cassandra-hbase)
 
+[Jena et nosql store](http://mail-archives.apache.org/mod_mbox/jena-users/201107.mbox/%3C4E2884A4.9080306@epimorphics.com%3E)
+
 [RDF storages vs. other NoSQL storages]
 (http://answers.semanticweb.com/questions/723/rdf-storages-vs-other-nosql-storages)
 
