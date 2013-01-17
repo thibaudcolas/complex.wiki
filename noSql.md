@@ -10,11 +10,8 @@ article en lien avec TDB-V et Jena
 (http://answers.semanticweb.com/questions/723/rdf-storages-vs-other-nosql-storages)
 
 _DB2_ ( >> propriétaire ! )
-
 [IBM DB2 nosql] (http://www-01.ibm.com/software/data/db2/linux-unix-windows/nosql-support.html)
-
 [DB2-RDF ](https://www.ibm.com/developerworks/mydeveloperworks/blogs/nlp/entry/db2_rdf_nosql_graph_support13?lang=en)
-
 [DB2-RDF pdf](https://docs.google.com/viewer?a=v&q=cache:67AQ6gxDx7kJ:https://www.ibm.com/developerworks/mydeveloperworks/blogs/nlp/resource/DB2_NoSQLGraphStore.pdf+&hl=fr&gl=fr&pid=bl&srcid=ADGEEShM6IwD68GXsfM4XqJARoo-dxvgNS_oCiILsujWhPsYX2zyzVY728ihvhPz8TAjYrhdpvKN1KvNsJuvVGL-V4CouFnmYbT8uYGrKKc99uiTTVJ4D9JM3mpvx7QjnFjuTGHas7uk&sig=AHIEtbRxJHVeONUso9j5rLHIuV0e6VQ1PA)
 
 
