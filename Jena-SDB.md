@@ -71,6 +71,10 @@ Reste à importer les données au sein de la base avec la commande `sdbload --sd
 
 Pour finir, le script `sdbconfig --sdb sdb.ttl --index` créé les indexes accélérant les requêtes. On peut enfin lancer une requête avec `sdbquery --sdb sdb-xeround-complex.ttl 'SELECT * WHERE { ?s a ?p } LIMIT 10'` pour vérifier que tout a bien été exécuté avec succès.
 
+### Configuration et remplissage via l'API Java ###
+
+[Configurer SDB en Java](https://jena.apache.org/documentation/sdb/javaapi.html#formatting-or-emptying-the-store)
+
 ## Utilisation ##
 
 Avec la librairie Java de SDB, on peut configurer et exploiter des bases SDB. Voici un exemple d'utilisation avec les classes Store et Dataset, reposant sur la description externe :
