@@ -5,5 +5,5 @@
 
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
-* [>> 2.3 Systèmes de stockage](https://github.com/masalthunlass/complex/wiki/2.3_Systèmes-de-stockage)
+* [<< 2.3 Systèmes de stockage](https://github.com/masalthunlass/complex/wiki/2.3_Systèmes-de-stockage)
 * [>> 3.1 Modèles Jena](https://github.com/masalthunlass/complex/wiki/3.1_Modèles-Jena)
