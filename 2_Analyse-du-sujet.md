@@ -4,7 +4,13 @@ L'objectif du sujet est l'exploitation de diverses sources de données.
 
 ## [2.2 API Jena](https://github.com/masalthunlass/complex/wiki/2.2_API-Jena)
 
-Ce projet s'articule autour de  l'API de Jena et de ses modèles.
+Ce projet s'articule autour de  l'API de Jena et de ses modèles. Nous avons retenu les systèmes de gestion de données suivants : 
+* SDB :
+* TDB :
+* D2RQ :
+* memoryModel
+
+
 
 ## [2.3 Système de stockage](https://github.com/masalthunlass/complex/wiki/2.3_Systèmes-de-stockage)
 
