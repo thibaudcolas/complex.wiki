@@ -69,7 +69,7 @@ WHERE { ?desc passim:isAccessibilityForDisabledPerson 'Oui' ;
 ####  impot_moyen total dans le département de l'Hérault par année
 
 ```
-SELECT DISTINCT sum(?impotM) AS as impotMoyen
+SELECT DISTINCT sum(?impotM) AS  impotMoyen
 WHERE {
 	?impot vocab:impot_codeinsee ?codecom;
                rdf:type vocab:impot ;
@@ -113,4 +113,21 @@ SELECT DISTINCT ?lat ?long
 	?commune wgs84_pos:long ?long .
      } 
 ```
+pas sûre 
+
+#### classement de la population des régions où il y a un service de calcul d'itinéraires et horaires
+
+```
+SELECT DISTINCT ?nom ?popTotale
+	WHERE {
+	?desc passim:typeOfService passim:CalculDitineraire ;
+              passim:typeOfService passim:Horaires ;
+	      passim:region ?region .
+        ?region rdf:type igeo:Region ;
+		igeo:nom ?nom ;
+ 		idemo:population ?popLeg ;
+	        idemo:populationTotale ?popTotale .
+     } ORDER BY DESC ;
+```
+pas sûre 
 
