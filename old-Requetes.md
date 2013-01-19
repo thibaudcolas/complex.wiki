@@ -86,7 +86,7 @@ WHERE {
 ####  nombre de redevables total par département de plus de 500 000 habitants
 
 ```
-SELECT DISTINCT count(?nbrR) AS nbreTotal
+SELECT DISTINCT sum(?nbrR) AS nbreTotal
 	WHERE {
 	?impot vocab:impot_codeinsee ?codecom;
                rdf:type vocab:impot ;
