@@ -85,7 +85,7 @@ WHERE {
 
 ####  nombre de redevables total par département de plus de 500 000 habitants
 
-```SELECT DISTINCT count(?nbrR as ?impotMoyen)
+```SELECT DISTINCT count(?nbrR) AS nbreTotal
 	WHERE {
 	?impot <vocab:impot_codeinsee> ?codecom;
                <rdf:type> <vocab:impot> ;
@@ -94,9 +94,11 @@ WHERE {
 	?commune <igeo:codeCommune> ?codecom .
         ?dep <rdf:type> <igeo:Departement> ;
              <igeo:subdivisionDirecte> ?arr ;
-	     <igeo:nom> "Hérault" .
+               <idemo:population> ?pop ;
+               <idemo:populationTotale> ?popT .
+        FILTER (?dep > 500000).
         ?arr <igeo:subdivisionDirecte> ?commune .
-     } group by  ?annee;
+     } group by  ?dep;
 ```
 
 #### coordonnées des communes ....
