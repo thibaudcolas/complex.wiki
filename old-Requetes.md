@@ -2,16 +2,16 @@
 
 ```
 SELECT DISTINCT ?ville
-WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-               <vocab:impot_nbrredevables> ?nbr;
-               <vocab:impot_annee> '2010'.
-        FILTER (?nbr > 150).
-      ?commune <igeo:codeCommune> ?codecom ;
-               <igeo:nom> ?ville ;
-               <idemo:population> ?pop ;
-               <idemo:populationTotale> ?popT .
-  FILTER (?popT > 40000).
+WHERE { ?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+               vocab:impot_nbrredevables ?nbr;
+               vocab:impot_annee '2010'.
+        FILTER (?nbr  150).
+      ?commune igeo:codeCommune ?codecom ;
+               igeo:nom ?ville ;
+               idemo:population ?pop ;
+               idemo:populationTotale ?popT .
+  FILTER (?popT  40000).
 }
 ```
 
@@ -19,21 +19,21 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 
 ```
 SELECT DISTINCT ?ville
-WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-               <vocab:impot_impotmoyen> ?impM .
-      ?commune <igeo:codeCommune> ?codecom ;
-               <igeo:nom> ?ville .
+WHERE { ?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+               vocab:impot_impotmoyen ?impM .
+      ?commune igeo:codeCommune ?codecom ;
+               igeo:nom ?ville .
 } ORDER BY DESC(?impM) LIMIT 1 
 ```
 ou
 ```
 SELECT DISTINCT ?ville max(?impM as ?impMax )
-WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-               <vocab:impot_impotmoyen> ?impM .
-      ?commune <igeo:codeCommune> ?codecom ;
-               <igeo:nom> ?ville .
+WHERE { ?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+               vocab:impot_impotmoyen ?impM .
+      ?commune igeo:codeCommune ?codecom ;
+               igeo:nom ?ville .
 }
 ```
 
@@ -41,19 +41,19 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 
 ```
 SELECT DISTINCT ?dep
-WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-               <vocab:impot_nbrredevables> ?nbr;
-               <vocab:impot_annee> '2010'.
-        FILTER (?nbr > 150).
-      ?commune <igeo:codeCommune> ?codecom ;
-               <igeo:nom> ?ville ;
-               <idemo:population> ?pop ;
-               <idemo:populationTotale> ?popT .
-  FILTER (?popT > 40000).
-      ?dep <rdf:type> <igeo:Departement> ;
-           <igeo:subdivisionDirecte> ?arr .
-      ?arr <igeo:subdivisionDirecte> ?commune .
+WHERE { ?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+               vocab:impot_nbrredevables ?nbr;
+               vocab:impot_annee '2010'.
+        FILTER (?nbr  150).
+      ?commune igeo:codeCommune ?codecom ;
+               igeo:nom ?ville ;
+               idemo:population ?pop ;
+               idemo:populationTotale ?popT .
+  FILTER (?popT  40000).
+      ?dep rdf:type igeo:Departement ;
+           igeo:subdivisionDirecte ?arr .
+      ?arr igeo:subdivisionDirecte ?commune .
 }
 ```
 
@@ -61,8 +61,8 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 
 ```
 SELECT DISTINCT count(?desc) AS service
-WHERE { ?desc <passim:isAccessibilityForDisabledPerson> 'Oui' ;
-	?desc <passim:department> ?dep ;	
+WHERE { ?desc passim:isAccessibilityForDisabledPerson 'Oui' ;
+	?desc passim:department ?dep ;	
 } group by ?dep .
 ```
 
@@ -71,15 +71,15 @@ WHERE { ?desc <passim:isAccessibilityForDisabledPerson> 'Oui' ;
 ```
 SELECT DISTINCT sum(?impotM) AS as impotMoyen
 WHERE {
-	?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-		<vocab:impot_annee> ?annee ;
-               <vocab:impot_impotmoyen> ?impotM .
-	?commune <igeo:codeCommune> ?codecom .
-        ?dep <rdf:type> <igeo:Departement> ;
-             <igeo:subdivisionDirecte> ?arr ;
-	     <igeo:nom> "Hérault" .
-        ?arr <igeo:subdivisionDirecte> ?commune .
+	?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+		vocab:impot_annee ?annee ;
+               vocab:impot_impotmoyen ?impotM .
+	?commune igeo:codeCommune ?codecom .
+        ?dep rdf:type igeo:Departement ;
+             igeo:subdivisionDirecte ?arr ;
+	     igeo:nom "Hérault" .
+        ?arr igeo:subdivisionDirecte ?commune .
      } group by  ?annee;
 ```
 
@@ -88,19 +88,29 @@ WHERE {
 ```
 SELECT DISTINCT count(?nbrR) AS nbreTotal
 	WHERE {
-	?impot <vocab:impot_codeinsee> ?codecom;
-               <rdf:type> <vocab:impot> ;
-		<vocab:impot_annee> ?annee ;
-               <vocab:impot_nbredevables> ?nbrR .
-	?commune <igeo:codeCommune> ?codecom .
-        ?dep <rdf:type> <igeo:Departement> ;
-             <igeo:subdivisionDirecte> ?arr ;
-               <idemo:population> ?pop ;
-               <idemo:populationTotale> ?popT .
-        FILTER (?dep > 500000).
-        ?arr <igeo:subdivisionDirecte> ?commune .
+	?impot vocab:impot_codeinsee ?codecom;
+               rdf:type vocab:impot ;
+		vocab:impot_annee ?annee ;
+               vocab:impot_nbredevables ?nbrR .
+	?commune igeo:codeCommune ?codecom .
+        ?dep rdf:type igeo:Departement ;
+             igeo:subdivisionDirecte ?arr ;
+               idemo:population ?pop ;
+               idemo:populationTotale ?popT .
+        FILTER (?dep  500000).
+        ?arr igeo:subdivisionDirecte ?commune .
      } group by  ?dep;
 ```
 
-#### coordonnées des communes ....
+#### coordonnées des "communes"  où il y a un mode de transport train
+
+```
+SELECT DISTINCT ?lat ?long
+	WHERE {
+	?desc passim:modeOfTransport passim:Train ;
+                 passim:centerTown ?commune .
+        ?commune wgs84_pos:lat ?lat ;
+	?commune wgs84_pos:long ?long .
+     } 
+```
 
