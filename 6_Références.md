@@ -2,6 +2,8 @@
 
 # Références #
 
+Ces ressources ont été utilisées dans l'analyse du sujet, la définition de nos objectifs et de notre architecture, et la réalisation de l'application.
+
 ## Java ##
 
 - [https://jena.apache.org/](https://jena.apache.org/)
