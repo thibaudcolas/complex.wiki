@@ -69,7 +69,7 @@ WHERE { ?desc <passim:isAccessibilityForDisabledPerson> 'Oui' ;
 ####  impot_moyen total dans le département de l'hérault par année
 
 ```
-SELECT DISTINCT count(?impotM as ?impotMoyen)
+SELECT DISTINCT sum(?impotM as ?impotMoyen)
 WHERE {
 	?impot <vocab:impot_codeinsee> ?codecom;
                <rdf:type> <vocab:impot> ;
