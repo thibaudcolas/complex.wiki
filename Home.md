@@ -4,10 +4,10 @@ Triple Bench est une application de benchmarking d'architectures de triple store
 
 __Équipe :__
 
+* [Thibaud Colas](https://github.com/thibweb)
+* [Thibaut Marmin](https://github.com/marminthibaut)
 * [Namrata Patel](https://github.com/violethaze)
 * [Mathilde Salthun-Lassalle](https://github.com/masalthunlass)
-* [Thibaut Marmin](https://github.com/marminthibaut)
-* [Thibaud Colas](https://github.com/thibweb)
 
 ![The main user view - screenshot](https://raw.github.com/wiki/masalthunlass/complex/img/triple-bench-main.png)
 
