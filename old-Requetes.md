@@ -57,3 +57,36 @@ WHERE { ?impot <vocab:impot_codeinsee> ?codecom;
 }
 ```
 
+#### nombre de services de transports accessibles aux handicapés 
+
+```
+SELECT DISTINCT count(?desc as ?service)
+WHERE { ?desc <passim:isAccessibilityForDisabledPerson> 'Oui' ;
+	?desc <passim:department> ?dep ;	
+} group by ?dep .
+```
+
+####  impot_moyen total dans le département de l'hérault par année
+
+```
+SELECT DISTINCT count(?impotM as ?impotMoyen)
+WHERE {
+	?impot <vocab:impot_codeinsee> ?codecom;
+               <rdf:type> <vocab:impot> ;
+		<vocab:impot_annee> ?annee ;
+               <vocab:impot_impotmoyen> ?impotM .
+	?commune <igeo:codeCommune> ?codecom .
+        ?dep <rdf:type> <igeo:Departement> ;
+             <igeo:subdivisionDirecte> ?arr ;
+	     <igeo:nom> "Hérault" .
+        ?arr <igeo:subdivisionDirecte> ?commune .
+     } group by  ?annee;
+```
+
+####  nombre de redevables total par département de plus de 500 000 habitants
+
+```
+```
+
+#### coordonnées des communes ....
+
