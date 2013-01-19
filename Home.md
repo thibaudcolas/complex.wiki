@@ -40,3 +40,5 @@ __Équipe :__
 ### 4. __[Méthode de travail et difficultés](https://github.com/masalthunlass/complex/wiki/4_Méthode-de-travail-et-difficultés)__
   
 ### 5. __[Conclusion](https://github.com/masalthunlass/complex/wiki/5_Conclusion)__
+
+### 6. __[Références](https://github.com/masalthunlass/complex/wiki/6_Références)__
