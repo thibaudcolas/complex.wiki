@@ -10,13 +10,13 @@ Ces ressources ont été utilisées dans l'analyse du sujet, la définition de n
 ## SPARQL ##
 
 - [http://www.sparql.org/query-validator.html](http://www.sparql.org/query-validator.html)
-- [https://files.ifi.uzh.ch/ddis/oldweb/ddis/research/completed-](https://files.ifi.uzh.ch/ddis/oldweb/ddis/research/completed-projects/semweb/sparql-opt/index.html)
+- [https://files.ifi.uzh.ch/ddis/oldweb/ddis/research/completed-projects/semweb/sparql-opt/index.html](https://files.ifi.uzh.ch/ddis/oldweb/ddis/research/completed-projects/semweb/sparql-opt/index.html)
 - [http://www.w3.org/TR/rdf-sparql-json-res/](http://www.w3.org/TR/rdf-sparql-json-res/)
 
 ## Benchmarking ##
 
 - [https://jmeter.apache.org/](https://jmeter.apache.org/)
-- [http://wifo5-03.informatik.uni-mannheim.](http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/)
+- [http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/](http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/)
 - [http://www.w3.org/wiki/RdfStoreBenchmarking](http://www.w3.org/wiki/RdfStoreBenchmarking)
 - [http://aksw.org/Projects/DBPSB.html](http://aksw.org/Projects/DBPSB.html)
 
