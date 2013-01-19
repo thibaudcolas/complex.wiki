@@ -2,7 +2,7 @@
 
 Triple Bench est une application de benchmarking d'architectures de triple stores interconnectés. Ce wiki explique en détail ses objectifs, choix architecturaux et sa réalisation.
 
-![The main user view - screenshot]((https://raw.github.com/masalthunlass/complex/wiki/master/img/triple-bench-main.png)
+![The main user view - screenshot](https://raw.github.com/wiki/masalthunlass/complex/img/triple-bench-main.png)
 
 ### 1. __[Déscription du systèmes](https://github.com/masalthunlass/complex/wiki/1_Déscription-du-systèmes)__
 
