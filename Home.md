@@ -1,5 +1,7 @@
 ## Triple Bench : interconnexion de sources de données et benchmarking ##
 
+Triple Bench est une application de benchmarking d'architectures de triple stores interconnectés. Ce wiki explique en détail ses objectifs, choix architecturaux et sa réalisation.
+
 ### 1. __[Déscription du systèmes](https://github.com/masalthunlass/complex/wiki/1_Déscription-du-systèmes)__
 
 1.1. [Introduction](https://github.com/masalthunlass/complex/wiki/1.1_Introduction)
