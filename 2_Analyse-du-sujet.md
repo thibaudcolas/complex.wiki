@@ -6,7 +6,7 @@ L'objectif du sujet est l'exploitation de diverses sources de données. [(décri
 
 Ce projet s'articule autour de  l'API de Jena et de ses modèles.
 
-D'autre part, les données doivent être réparties au sein de systèmes de gestion de données différents. De notre volonté de comparaison des performances des systèmes a découlé le choix de toutes les technologies liée à cette API. Nous avons donc naturellement retenu les systèmes de gestion de données suivants : [(décrits dans la partie 3.2)](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-données.md )
+D'autre part, les données doivent être réparties au sein de systèmes de gestion de données différents. De notre volonté de comparaison des performances des systèmes a découlé le choix de toutes les technologies liée à cette API. Nous avons donc naturellement retenu les systèmes de gestion de données suivants : [(décrits dans la partie 3.2)](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-données )
 
 (image à rajouter que je dois faire)
 
