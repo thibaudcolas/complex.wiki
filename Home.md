@@ -11,34 +11,34 @@ __Équipe :__
 
 ![The main user view - screenshot](https://raw.github.com/wiki/masalthunlass/complex/img/triple-bench-main.png)
 
-### 1. __[Déscription du systèmes](https://github.com/masalthunlass/complex/wiki/1_Déscription-du-systèmes)__
+### 1. __[Description du système](https://github.com/masalthunlass/complex/wiki/1_Description-du-syst%C3%A8me)__
 
 1.1. [Introduction](https://github.com/masalthunlass/complex/wiki/1.1_Introduction)
 
-1.2. [Système de mesure de perfomances](https://github.com/masalthunlass/complex/wiki/1.2_Système-de-mesure-de-perfomances)
+1.2. [Système de mesure de perfomances]https://github.com/masalthunlass/complex/wiki/1.2_Syste%CC%80me-de-mesure-de-perfomances)
 
-1.3. [Jeux de données](https://github.com/masalthunlass/complex/wiki/1.3_Jeux-de-données)
+1.3. [Jeux de données](https://github.com/masalthunlass/complex/wiki/1.3_Jeux-de-donne%CC%81es)
   
 ### 2. __[Analyse du sujet](https://github.com/masalthunlass/complex/wiki/2_Analyse-du-sujet)__
 
-2.1. [Jeux de données](https://github.com/masalthunlass/complex/wiki/2.1_Jeux-de-données)
+2.1. [Jeux de données](https://github.com/masalthunlass/complex/wiki/2.1_Jeux-de-donne%CC%81es)
 
 2.2. [API Jena](https://github.com/masalthunlass/complex/wiki/2.2_API-Jena)
 
-2.3. [Systèmes de stockage](https://github.com/masalthunlass/complex/wiki/2.3_Systèmes-de-stockage)
+2.3. [Interrogation SPARQL](https://github.com/masalthunlass/complex/wiki/2.3_Interrogation-SPARQL)
   
-### 3. __[Réalisation](https://github.com/masalthunlass/complex/wiki/3_Réalisation)__
+### 3. __[Réalisation](https://github.com/masalthunlass/complex/wiki/3_Re%CC%81alisation)__
 
-3.1. [Modèles Jena](https://github.com/masalthunlass/complex/wiki/3.1_Modèles-Jena)
+3.1. [Modèles Jena](https://github.com/masalthunlass/complex/wiki/3.1_Mode%CC%80les-Jena)
 
-3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-données)
+3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-donne%CC%81es)
 
-3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-données)
+3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donn%CC%81es)
 
 3.4. [Interface utilisateur](https://github.com/masalthunlass/complex/wiki/3.4_Interface-utilisateur)
   
-### 4. __[Méthode de travail et difficultés](https://github.com/masalthunlass/complex/wiki/4_Méthode-de-travail-et-difficultés)__
+### 4. __[Méthode de travail et difficultés](https://github.com/masalthunlass/complex/wiki/4_M%CC%81thode-de-travail-et-difficult%CC%81s)__
   
 ### 5. __[Conclusion](https://github.com/masalthunlass/complex/wiki/5_Conclusion)__
 
-### 6. __[Références](https://github.com/masalthunlass/complex/wiki/6_Références)__
+### 6. __[Références](https://github.com/masalthunlass/complex/wiki/6_R%CC%81f%CC%81rences)__
