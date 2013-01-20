@@ -16,6 +16,7 @@ S'il est avantageux de pouvoir stocker des triplets sans les inconvénients lié
 * **D2RQ** : Le choix de ce système est également motivé par le fait qu'il est plus adapté de stocker des données de fichiers csv dans une relation d'un schéma relationnel.
 * **memoryModel** : Enfin, Jena peut stocker un graphe rdf en mémoire.
 
+## 2.3 requêtes SPARQL
 
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
