@@ -44,7 +44,7 @@ Quoiqu'il en soit, les trois librairies fonctionnent maintenant de concert et no
 
 ### bases NoSql ###
 
-Le stockage en bases de données noSQL pose de nombreuses questions : le choix du type de base noSQL ( orienté graphe, orienté clé/valeur, orienté colonne), la manière de structurer les triples pour le stockage dans une telle base, la mise en place d'une interrogation sparql par une liaison avec l'API Jena.
+Le stockage en bases de données noSQL pose de nombreuses questions : le choix du type de base noSQL ( orienté graphe, orienté clé/valeur, orienté colonne), la manière de structurer les triples pour le stockage dans une telle base, la mise en place d'une interrogation sparql par une liaison avec l'API Jena. Or les solutions existentes, qui permettent de travailler avec Jena, sont peu nombreuses et difficiles à mettre en place.
 
 ### Benchmarking ###
 
