@@ -14,7 +14,7 @@ D'autre part, les données doivent être réparties au sein de systèmes de gest
 S'il est avantageux de pouvoir stocker des triplets sans les inconvénients liés à la rigueur du schéma relationnel, cette méthode suppose une multiplication des auto-jointures qui affecte peut être ses performances.
 * **TDB** : Comme tout triplestore natif, TDB est une solution souple sans schéma prédéfini. Ce qui en terme de performances concentre la problématique sur l'accès aux données stockées dans des fichiers physiques.
 * **D2RQ** : Le choix de ce système est également motivé par le fait qu'il est plus adapté de stocker des données de fichiers csv dans une relation d'un schéma relationnel.
-* **memoryModel** : Enfin, Jena peut stocker un graphe rdf en mémoire.
+* **memoryModel** : Enfin,le dernier système que propose cet Api est le stockage d'un graphe rdf en mémoire.
 
 ## 2.3 Interrogation en SPARQL 
 
