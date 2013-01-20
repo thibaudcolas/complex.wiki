@@ -6,7 +6,7 @@ Ayant réuni deux groupes (quatre personnes) pour ce projet, l'organisation de l
 
 Nous nous sommes principalement basés sur l'outil [GitHub](http://github.com), qui offre l'une des meilleures gestions du code possible (via Git), ainsi qu'un outil de documentation performant (ce wiki), et la possibilité de gérer tâches, versions, bugs et participation de manière agréable.
 
-En complément, nous avons utilisé [TitanPad](http://titanpad.com/neuneu), un outil d'édition de documents collaboratif, qui permet de travailler en temps réel à plusieurs sur un document tout en chattant.
+En complément, nous avons utilisé [TitanPad](http://titanpad.com/), un outil d'édition de documents collaboratif, qui permet de travailler en temps réel à plusieurs sur un document tout en chattant.
 
 Le projet est principalement réalisé avec l'IDE [Eclipse](http://eclipse.org), et les configurations sont suffisamment génériques pour que tous aient pu accéder, éditer et travailler sur l'ensemble du projet.
 
