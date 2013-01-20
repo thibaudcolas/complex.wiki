@@ -33,12 +33,12 @@ __Équipe :__
 
 3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-donne%CC%81es)
 
-3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donn%CC%81es)
+3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donne%CC%81es)
 
 3.4. [Interface utilisateur](https://github.com/masalthunlass/complex/wiki/3.4_Interface-utilisateur)
   
-### 4. __[Méthode de travail et difficultés](https://github.com/masalthunlass/complex/wiki/4_M%CC%81thode-de-travail-et-difficult%CC%81s)__
+### 4. __[Méthode de travail et difficultés](https://github.com/masalthunlass/complex/wiki/4_Me%CC%81thode-de-travail-et-difficulte%CC%81s)__
   
 ### 5. __[Conclusion](https://github.com/masalthunlass/complex/wiki/5_Conclusion)__
 
-### 6. __[Références](https://github.com/masalthunlass/complex/wiki/6_R%CC%81f%CC%81rences)__
+### 6. __[Références](https://github.com/masalthunlass/complex/wiki/6_Re%CC%81fe%CC%81rences)__
