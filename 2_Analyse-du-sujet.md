@@ -18,6 +18,8 @@ S'il est avantageux de pouvoir stocker des triplets sans les inconvénients lié
 
 ## 2.3 Interrogation en SPARQL 
 
+Nous avons choisi d'exploiter la réprésentation Model spécifique à Jena : elle nous permet de construire un Model composite, union des graphes obtenus à partir de nos sources de données. Les requêtes SPARQL sont effectuées sur le modèle ainsi créé.
+
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
 * [<< 1.3 Jeux de données](https://github.com/masalthunlass/complex/wiki/1.3_Jeux-de-données)
