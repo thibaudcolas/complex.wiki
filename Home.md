@@ -11,7 +11,7 @@ __Équipe :__
 
 ![The main user view - screenshot](https://raw.github.com/wiki/masalthunlass/complex/img/triple-bench-main.png)
 
-### 1. __[Description du système](https://github.com/masalthunlass/complex/wiki/1_Description-du-syst%C3%A8me)__
+### 1. __[Description du système](https://github.com/masalthunlass/complex/wiki/1_Description-du-syste%CC%80me)__
 
 1.1. [Introduction](https://github.com/masalthunlass/complex/wiki/1.1_Introduction)
 
