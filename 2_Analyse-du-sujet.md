@@ -4,7 +4,9 @@ L'objectif du sujet est l'exploitation de diverses sources de données.
 
 ## [2.2 API Jena et systèmes de stockage](https://github.com/masalthunlass/complex/wiki/2.2_API-Jena)
 
-Ce projet s'articule autour de  l'API de Jena et de ses modèles. D'autre part, les données doivent être réparties au sein de systèmes de gestion de données différents. De notre volonté de comparaison des performances des systèmes a découlé le choix de toutes les technologies liée à cette API. Nous avons donc naturellement retenu les systèmes de gestion de données suivants : [(décrits dans la partie 3.2)](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-données.md )
+Ce projet s'articule autour de  l'API de Jena et de ses modèles.
+
+D'autre part, les données doivent être réparties au sein de systèmes de gestion de données différents. De notre volonté de comparaison des performances des systèmes a découlé le choix de toutes les technologies liée à cette API. Nous avons donc naturellement retenu les systèmes de gestion de données suivants : [(décrits dans la partie 3.2)](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-données.md )
 
 (image à rajouter que je dois faire)
 
@@ -12,7 +14,7 @@ Ce projet s'articule autour de  l'API de Jena et de ses modèles. D'autre part, 
 S'il est avantageux de pouvoir stocker des triplets sans les inconvénients liés à la rigueur du schéma relationnel, cette méthode suppose une multiplication des auto-jointures qui affecte peut être ses performances.
 * **TDB** : Comme tout triplestore natif, TDB est une solution souple sans schéma prédéfini. Ce qui en terme de performances concentre la problématique sur l'accès aux données stockées dans des fichiers physiques.
 * **D2RQ** : Le choix de ce système est également motivé par le fait qu'il est plus adapté de stocker des données de fichiers csv dans une relation d'un schéma relationnel.
-* **memoryModel** : Enfin,
+* **memoryModel** : Enfin, Jena peut stocker un graphe rdf en mémoire.
 
 
 ---
