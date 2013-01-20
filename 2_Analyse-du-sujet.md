@@ -6,9 +6,8 @@
 
 
 
-## 2.3 Interrogation en SPARQL 
+## [2.3 Interrogation en SPARQL ](https://github.com/masalthunlass/complex/wiki/2.3_Interrogation-SPARQL)
 
-Nous avons choisi d'exploiter la réprésentation Model spécifique à Jena : elle nous permet de construire un Model composite, union des graphes obtenus à partir de nos sources de données. Les requêtes SPARQL sont effectuées sur le modèle ainsi créé.
 
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
