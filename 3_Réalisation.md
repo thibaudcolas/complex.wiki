@@ -5,5 +5,5 @@
 
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
-* [<< 2.3 Systèmes de stockage](https://github.com/masalthunlass/complex/wiki/2.3_Syste%CC%80mes-de-stockage)
+* [<< 2.3 Interrogation SPARQL](https://github.com/masalthunlass/complex/wiki/2.3_Interrogation-SPARQL)
 * [>> 3.1 Modèles Jena](https://github.com/masalthunlass/complex/wiki/3.1_Mode%CC%80les-Jena)
