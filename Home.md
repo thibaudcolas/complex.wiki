@@ -31,9 +31,9 @@ __Équipe :__
 
 3.1. [Modèles Jena](https://github.com/masalthunlass/complex/wiki/3.1_Modeles-Jena)
 
-3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-donnes)
+3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-donnees)
 
-3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donnes)
+3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donnees)
 
 3.4. [Interface utilisateur](https://github.com/masalthunlass/complex/wiki/3.4_Interface-utilisateur)
   
