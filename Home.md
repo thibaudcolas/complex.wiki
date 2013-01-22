@@ -17,7 +17,7 @@ __Équipe :__
 
 1.2. [Système de mesure de perfomances](https://github.com/masalthunlass/complex/wiki/1.2_Syste%CC%80me-de-mesure-de-perfomances)
 
-1.3. [Jeux de données](https://github.com/masalthunlass/complex/wiki/1.3_Jeux-de-donn%C3%A9es)
+1.3. [Jeux de données](https://github.com/masalthunlass/complex/wiki/1.3_Jeux-de-donnees)
   
 ### 2. __[Analyse du sujet](https://github.com/masalthunlass/complex/wiki/2_Analyse-du-sujet)__
 
