@@ -6,7 +6,7 @@ Ayant réuni deux groupes (quatre personnes) pour ce projet, l'organisation de l
 
 Nous nous sommes principalement basés sur l'outil [GitHub](http://github.com), qui offre l'une des meilleures gestions du code possible (via Git), ainsi qu'un outil de documentation performant (ce wiki), et la possibilité de gérer tâches, versions, bugs et participation de manière agréable.
 
-En complément, nous avons utilisé [TitanPad](http://titanpad.com/neuneu), un outil d'édition de documents collaboratif, qui permet de travailler en temps réel à plusieurs sur un document tout en chattant.
+En complément, nous avons utilisé [TitanPad](http://titanpad.com/), un outil d'édition de documents collaboratif, qui permet de travailler en temps réel à plusieurs sur un document tout en chattant.
 
 Le projet est principalement réalisé avec l'IDE [Eclipse](http://eclipse.org), et les configurations sont suffisamment génériques pour que tous aient pu accéder, éditer et travailler sur l'ensemble du projet.
 
@@ -34,13 +34,17 @@ Ici, la solution était simple et il a suffi d'utiliser une version de TDB plus 
 
 Mais dans le cas de D2RQ, la librairie demandée était Jena 2.7.0 (premier build chez Apache). Ne pouvant avoir deux fois Jena dans le même buildpath, il a donc été nécessaire de recompiler la dernière version de D2RQ (open-source) avec Jena 2.7.3. Une tâche difficile en apparence, mais qui a été facilitée grâce au port de D2RQ à Jena 2.7.4 dans sa dernière version en cours de développement.
 
-D2RQ ayant été réécri entre temps, il a tout de même été nécessaire de faire des changements importants dans son code, pouvant potentiellement causer des bugs.
+D2RQ ayant été réécrit entre temps, il a tout de même été nécessaire de faire des changements importants dans son code, pouvant potentiellement causer des bugs.
 
 Quoiqu'il en soit, les trois librairies fonctionnent maintenant de concert et notre dépôt Git contient une version de D2RQ compilée avec Jena 2.7.3.
 
 ### Génération de modèles Jena ###
 
 ### Volume de données ###
+
+### bases NoSql ###
+
+Le stockage en bases de données noSQL pose de nombreuses questions : le choix du type de base noSQL ( orienté graphe, orienté clé/valeur, orienté colonne), la manière de structurer les triples pour le stockage dans une telle base, la mise en place d'une interrogation sparql par une liaison avec l'API Jena. Or les solutions existentes, qui permettent de travailler avec Jena, sont peu nombreuses et difficiles à mettre en place.
 
 ### Benchmarking ###
 
@@ -52,5 +56,5 @@ Il ne faut donc pas considérer notre réalisation comme un bon exemple en mati�
 
 ---
 * [Sommaire](https://github.com/masalthunlass/complex/wiki/Home)
-* [<< Chapitre 3 - Réalisation](https://github.com/masalthunlass/complex/wiki/3_Réalisation)
+* [<< Chapitre 3 - Réalisation](https://github.com/masalthunlass/complex/wiki/3_Realisation)
 * [>> Chapitre 5 - Conclusion](https://github.com/masalthunlass/complex/wiki/5_Conclusion)

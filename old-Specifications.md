@@ -1,4 +1,4 @@
-# Spécifications #
+# old-Specifications #
 
 [TitanPad](http://titanpad.com/neuneu)
 
