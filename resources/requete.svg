@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="49cm" height="23cm" viewBox="356 19 966 442" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <path style="fill: #ffffff" d="M 861.417 100 L 984.25,100 C 1045.67,100 1045.67,100 1045.67,181.991 L 1045.67,345.972 C 1045.67,427.963 1045.67,427.963 984.25,427.963 L 861.417,427.963 C 800,427.963 800,427.963 800,345.972 L 800,181.991 C 800,100 800,100 861.417,100z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 861.417 100 L 984.25,100 C 1045.67,100 1045.67,100 1045.67,181.991 L 1045.67,345.972 C 1045.67,427.963 1045.67,427.963 984.25,427.963 L 861.417,427.963 C 800,427.963 800,427.963 800,345.972 L 800,181.991 C 800,100 800,100 861.417,100"/>
+    <text style="fill: #000000;text-anchor:start;font-size:16.9333;font-family:sanserif;font-style:normal;font-weight:normal" x="822.283" y="142.148">
+      <tspan x="822.283" y="142.148">      Création du </tspan>
+      <tspan x="822.283" y="163.315">      PairingDescription</tspan>
+      <tspan x="822.283" y="184.481"></tspan>
+      <tspan x="822.283" y="205.648">      Création d'une</tspan>
+      <tspan x="822.283" y="226.815">      CoolQuery</tspan>
+      <tspan x="822.283" y="247.981"></tspan>
+      <tspan x="822.283" y="269.148">      Exécution de la</tspan>
+      <tspan x="822.283" y="290.315">      CoolQuery</tspan>
+      <tspan x="822.283" y="311.481"></tspan>
+      <tspan x="822.283" y="332.648">      -&gt; Retour d'une </tspan>
+      <tspan x="822.283" y="353.815">           CoolResponse</tspan>
+      <tspan x="822.283" y="374.981"></tspan>
+      <tspan x="822.283" y="396.148">      Génération du JSON</tspan>
+    </text>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1029.74 280 C 1090,280 1140,220 1220.32,228.925"/>
+    <polygon style="fill: #000000" points="1022.24,280 1032.24,275 1029.74,280 1032.24,285 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1022.24,280 1032.24,275 1029.74,280 1032.24,285 "/>
+    <polygon style="fill: #000000" points="1227.78,229.753 1217.29,233.618 1220.32,228.925 1218.39,223.679 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1227.78,229.753 1217.29,233.618 1220.32,228.925 1218.39,223.679 "/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1080" y="220" width="80" height="60"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1080" y="220" width="80" height="60"/>
+  </g>
+  <g>
+    <path style="fill: #ffffff" d="M 400 180 L 440,180 C 460,180 460,180 460,210 L 460,270 C 460,300 460,300 440,300 L 400,300 C 380,300 380,300 380,270 L 380,210 C 380,180 380,180 400,180z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 400 180 L 440,180 C 460,180 460,180 460,210 L 460,270 C 460,300 460,300 440,300 L 400,300 C 380,300 380,300 380,270 L 380,210 C 380,180 380,180 400,180"/>
+    <text style="fill: #000000;text-anchor:start;font-size:12.8;font-family:sanserif;font-style:normal;font-weight:normal" x="394" y="207.9">
+      <tspan x="394" y="207.9"></tspan>
+    </text>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="420" y="246.775">
+    <tspan x="420" y="246.775">Client</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="920" y="86.775">
+    <tspan x="920" y="86.775">Serveur</tspan>
+  </text>
+  <text style="fill: #797979;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:normal;font-weight:500" x="640" y="145.65">
+    <tspan x="640" y="145.65">HTTP GET /</tspan>
+  </text>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" d="M 467.327 198.589 C 540,135 720,135 792.673,198.589"/>
+    <polygon style="fill: #797979" points="461.683,203.528 465.916,193.18 467.327,198.589 472.501,200.705 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" points="461.683,203.528 465.916,193.18 467.327,198.589 472.501,200.705 "/>
+    <polygon style="fill: #797979" points="798.317,203.528 787.499,200.705 792.673,198.589 794.084,193.18 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" points="798.317,203.528 787.499,200.705 792.673,198.589 794.084,193.18 "/>
+  </g>
+  <text style="fill: #797979;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:italic;font-weight:normal" x="635" y="170.65">
+    <tspan x="635" y="170.65">default.jsp</tspan>
+  </text>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #006906" d="M 469.547 281.909 C 560,300 690,300 790.421,281.742"/>
+    <polygon style="fill: #006906" points="462.193,280.439 472.979,277.497 469.547,281.909 471.018,287.303 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #006906" points="462.193,280.439 472.979,277.497 469.547,281.909 471.018,287.303 "/>
+    <polygon style="fill: #006906" points="797.8,280.4 788.856,287.108 790.421,281.742 787.067,277.27 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #006906" points="797.8,280.4 788.856,287.108 790.421,281.742 787.067,277.27 "/>
+  </g>
+  <text style="fill: #006906;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:normal;font-weight:500" x="630" y="266.831">
+    <tspan x="630" y="266.831">HTTP POST /request</tspan>
+    <tspan x="630" y="284.469">sparql + environnement</tspan>
+  </text>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" d="M 468.511 240.272 C 550,195 710,195 791.489,240.272"/>
+    <polygon style="fill: #797979" points="461.955,243.914 468.268,234.687 468.511,240.272 473.124,243.428 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" points="461.955,243.914 468.268,234.687 468.511,240.272 473.124,243.428 "/>
+    <polygon style="fill: #797979" points="798.045,243.914 786.876,243.428 791.489,240.272 791.732,234.687 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #797979" points="798.045,243.914 786.876,243.428 791.489,240.272 791.732,234.687 "/>
+  </g>
+  <text style="fill: #797979;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:normal;font-weight:500" x="630" y="200.65">
+    <tspan x="630" y="200.65">HTTP GET /queries</tspan>
+  </text>
+  <text style="fill: #797979;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:italic;font-weight:normal" x="640" y="225.65">
+    <tspan x="640" y="225.65">json</tspan>
+  </text>
+  <text style="fill: #006906;text-anchor:middle;font-size:14.1111;font-family:RockoFLF;font-style:italic;font-weight:normal" x="640" y="311.831">
+    <tspan x="640" y="311.831">réponse</tspan>
+    <tspan x="640" y="329.469">statistiques</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="800" y="170" width="40" height="140"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="800" y="170" width="40" height="140"/>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:12.7998;font-family:sanserif;font-style:normal;font-weight:normal" x="820" y="188.45">
+    <tspan x="820" y="188.45">S</tspan>
+    <tspan x="820" y="204.45">E</tspan>
+    <tspan x="820" y="220.45">R</tspan>
+    <tspan x="820" y="236.45">V</tspan>
+    <tspan x="820" y="252.45">L</tspan>
+    <tspan x="820" y="268.45">E</tspan>
+    <tspan x="820" y="284.45">T</tspan>
+    <tspan x="820" y="300.45">S</tspan>
+  </text>
+  <g>
+    <g>
+      <polygon style="fill: #ffffff" points="1170,20 1206.75,20 1219,32.25 1219,81.25 1170,81.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1170,20 1206.75,20 1219,32.25 1219,81.25 1170,81.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1206.75,20 1206.75,32.25 1219,32.25 1219,32.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="1160,30 1196.75,30 1209,42.25 1209,91.25 1160,91.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1160,30 1196.75,30 1209,42.25 1209,91.25 1160,91.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1196.75,30 1196.75,42.25 1209,42.25 1209,42.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="1150,40 1186.75,40 1199,52.25 1199,101.25 1150,101.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1150,40 1186.75,40 1199,52.25 1199,101.25 1150,101.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1186.75,40 1186.75,52.25 1199,52.25 1199,52.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="1140,50 1176.75,50 1189,62.25 1189,111.25 1140,111.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1140,50 1176.75,50 1189,62.25 1189,111.25 1140,111.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1176.75,50 1176.75,62.25 1189,62.25 1189,62.25 "/>
+    </g>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1020 150 C 1070,150 1080,80 1120.26,80"/>
+    <polygon style="fill: #000000" points="1127.76,80 1117.76,85 1120.26,80 1117.76,75 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1127.76,80 1117.76,85 1120.26,80 1117.76,75 "/>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="1170" y="131.775">
+    <tspan x="1170" y="131.775">conf</tspan>
+  </text>
+  <g>
+    <g>
+      <path style="fill: #ffffff" d="M 1240 189 C 1240,180 1300,180 1300,189 L 1300,261 C 1300,270 1240,270 1240,261 L 1240,189z"/>
+      <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1240 189 C 1240,180 1300,180 1300,189 L 1300,261 C 1300,270 1240,270 1240,261 L 1240,189"/>
+      <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1240 189 C 1240,198 1300,198 1300,189 L 1300,261"/>
+      <text style="fill: #000000;text-anchor:start;font-size:12.8;font-family:sanserif;font-style:normal;font-weight:normal" x="1250" y="219.9">
+        <tspan x="1250" y="219.9"></tspan>
+      </text>
+    </g>
+    <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="1270" y="286.775">
+      <tspan x="1270" y="286.775">SGBD</tspan>
+    </text>
+  </g>
+  <g>
+    <g>
+      <g>
+        <polygon style="fill: #ffffff" points="1180,340 1216.75,340 1229,352.25 1229,401.25 1180,401.25 "/>
+        <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1180,340 1216.75,340 1229,352.25 1229,401.25 1180,401.25 "/>
+        <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1216.75,340 1216.75,352.25 1229,352.25 1229,352.25 "/>
+      </g>
+      <g>
+        <polygon style="fill: #ffffff" points="1170,350 1206.75,350 1219,362.25 1219,411.25 1170,411.25 "/>
+        <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1170,350 1206.75,350 1219,362.25 1219,411.25 1170,411.25 "/>
+        <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1206.75,350 1206.75,362.25 1219,362.25 1219,362.25 "/>
+      </g>
+      <g>
+        <polygon style="fill: #ffffff" points="1160,360 1196.75,360 1209,372.25 1209,421.25 1160,421.25 "/>
+        <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1160,360 1196.75,360 1209,372.25 1209,421.25 1160,421.25 "/>
+        <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1196.75,360 1196.75,372.25 1209,372.25 1209,372.25 "/>
+      </g>
+      <g>
+        <polygon style="fill: #ffffff" points="1150,370 1186.75,370 1199,382.25 1199,431.25 1150,431.25 "/>
+        <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1150,370 1186.75,370 1199,382.25 1199,431.25 1150,431.25 "/>
+        <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1186.75,370 1186.75,382.25 1199,382.25 1199,382.25 "/>
+      </g>
+    </g>
+    <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="1190" y="456.775">
+      <tspan x="1190" y="456.775">FS</tspan>
+    </text>
+  </g>
+  <g>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 1029.24 293.079 C 1080,310 1110,350 1150.26,350"/>
+    <polygon style="fill: #000000" points="1022.12,290.707 1033.19,289.126 1029.24,293.079 1030.03,298.613 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1022.12,290.707 1033.19,289.126 1029.24,293.079 1030.03,298.613 "/>
+    <polygon style="fill: #000000" points="1157.76,350 1147.76,355 1150.26,350 1147.76,345 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1157.76,350 1147.76,355 1150.26,350 1147.76,345 "/>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="1120" y="245.937">
+    <tspan x="1120" y="245.937">D2RQ</tspan>
+    <tspan x="1120" y="267.104">SDB</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1070" y="310" width="50" height="30"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1070" y="310" width="50" height="30"/>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="1095" y="331.775">
+    <tspan x="1095" y="331.775">TDB</tspan>
+  </text>
+</svg>

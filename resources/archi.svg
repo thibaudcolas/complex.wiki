@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="31cm" height="16cm" viewBox="336 97 606 304" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <path style="fill: #ffffff" d="M 455 140 L 645,140 C 740,140 740,140 740,195 L 740,305 C 740,360 740,360 645,360 L 455,360 C 360,360 360,360 360,305 L 360,195 C 360,140 360,140 455,140z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke-dasharray: 6; stroke: #000000" d="M 455 140 L 645,140 C 740,140 740,140 740,195 L 740,305 C 740,360 740,360 645,360 L 455,360 C 360,360 360,360 360,305 L 360,195 C 360,140 360,140 455,140"/>
+    <text style="fill: #000000;text-anchor:start;font-size:12.7998;font-family:sanserif;font-style:normal;font-weight:normal" x="370" y="161.9">
+      <tspan x="370" y="161.9"></tspan>
+    </text>
+  </g>
+  <g>
+    <path style="fill: #ffffff" d="M 860 129 C 860,120 920,120 920,129 L 920,201 C 920,210 860,210 860,201 L 860,129z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 860 129 C 860,120 920,120 920,129 L 920,201 C 920,210 860,210 860,201 L 860,129"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 860 129 C 860,138 920,138 920,129 L 920,201"/>
+    <text style="fill: #000000;text-anchor:start;font-size:12.7998;font-family:sanserif;font-style:normal;font-weight:normal" x="870" y="159.9">
+      <tspan x="870" y="159.9"></tspan>
+    </text>
+  </g>
+  <g>
+    <path style="fill: #ffffff" d="M 400 180 L 440,180 C 460,180 460,180 460,210 L 460,270 C 460,300 460,300 440,300 L 400,300 C 380,300 380,300 380,270 L 380,210 C 380,180 380,180 400,180z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 400 180 L 440,180 C 460,180 460,180 460,210 L 460,270 C 460,300 460,300 440,300 L 400,300 C 380,300 380,300 380,270 L 380,210 C 380,180 380,180 400,180"/>
+    <text style="fill: #000000;text-anchor:start;font-size:12.7998;font-family:sanserif;font-style:normal;font-weight:normal" x="394" y="207.9">
+      <tspan x="394" y="207.9"></tspan>
+    </text>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="420" y="246.775">
+    <tspan x="420" y="246.775">Client</tspan>
+  </text>
+  <g>
+    <path style="fill: #ffffff" d="M 660 180 L 700,180 C 720,180 720,180 720,210 L 720,270 C 720,300 720,300 700,300 L 660,300 C 640,300 640,300 640,270 L 640,210 C 640,180 640,180 660,180z"/>
+    <path style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" d="M 660 180 L 700,180 C 720,180 720,180 720,210 L 720,270 C 720,300 720,300 700,300 L 660,300 C 640,300 640,300 640,270 L 640,210 C 640,180 640,180 660,180"/>
+    <text style="fill: #000000;text-anchor:start;font-size:12.7998;font-family:sanserif;font-style:normal;font-weight:normal" x="654" y="207.9">
+      <tspan x="654" y="207.9"></tspan>
+    </text>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="680" y="246.775">
+    <tspan x="680" y="246.775">Serveur</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="489.472" y1="240" x2="610.528" y2="240"/>
+    <polygon style="fill: #000000" points="474.472,240 494.472,230 489.472,240 494.472,250 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="474.472,240 494.472,230 489.472,240 494.472,250 "/>
+    <polygon style="fill: #000000" points="625.528,240 605.528,250 610.528,240 605.528,230 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="625.528,240 605.528,250 610.528,240 605.528,230 "/>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="550" y="230.775">
+    <tspan x="550" y="230.775">HTTP</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:12.8;font-family:sanserif;font-style:italic;font-weight:normal" x="420" y="315.9">
+    <tspan x="420" y="315.9">Interface</tspan>
+    <tspan x="420" y="331.9">JS</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:12.8;font-family:sanserif;font-style:italic;font-weight:normal" x="680" y="316.4">
+    <tspan x="680" y="316.4">Servlet</tspan>
+    <tspan x="680" y="332.4">+ Model</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:12.8;font-family:sanserif;font-style:italic;font-weight:normal" x="560" y="377.9">
+    <tspan x="560" y="377.9">Application J2EE</tspan>
+  </text>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="756.281" y1="204.451" x2="823.719" y2="175.549"/>
+    <polygon style="fill: #000000" points="742.493,210.36 756.937,193.29 756.281,204.451 764.816,211.673 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="742.493,210.36 756.937,193.29 756.281,204.451 764.816,211.673 "/>
+    <polygon style="fill: #000000" points="837.507,169.64 823.063,186.71 823.719,175.549 815.184,168.327 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="837.507,169.64 823.063,186.71 823.719,175.549 815.184,168.327 "/>
+  </g>
+  <g>
+    <line style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" x1="758.139" y1="270.17" x2="831.861" y2="289.83"/>
+    <polygon style="fill: #000000" points="743.646,266.306 765.547,261.796 758.139,270.17 760.394,281.121 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="743.646,266.306 765.547,261.796 758.139,270.17 760.394,281.121 "/>
+    <polygon style="fill: #000000" points="846.354,293.694 824.453,298.204 831.861,289.83 829.606,278.879 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 4; stroke: #000000" points="846.354,293.694 824.453,298.204 831.861,289.83 829.606,278.879 "/>
+  </g>
+  <g>
+    <g>
+      <polygon style="fill: #ffffff" points="890,280 926.75,280 939,292.25 939,341.25 890,341.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="890,280 926.75,280 939,292.25 939,341.25 890,341.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="926.75,280 926.75,292.25 939,292.25 939,292.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="880,290 916.75,290 929,302.25 929,351.25 880,351.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="880,290 916.75,290 929,302.25 929,351.25 880,351.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="916.75,290 916.75,302.25 929,302.25 929,302.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="870,300 906.75,300 919,312.25 919,361.25 870,361.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="870,300 906.75,300 919,312.25 919,361.25 870,361.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="906.75,300 906.75,312.25 919,312.25 919,312.25 "/>
+    </g>
+    <g>
+      <polygon style="fill: #ffffff" points="860,310 896.75,310 909,322.25 909,371.25 860,371.25 "/>
+      <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="860,310 896.75,310 909,322.25 909,371.25 860,371.25 "/>
+      <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="896.75,310 896.75,322.25 909,322.25 909,322.25 "/>
+    </g>
+  </g>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="890" y="226.775">
+    <tspan x="890" y="226.775">SGBD</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="900" y="396.521">
+    <tspan x="900" y="396.521">FS</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:16.9333;font-family:RockoFLF;font-style:normal;font-weight:500" x="550" y="129.275">
+    <tspan x="550" y="129.275">Triple Bench</tspan>
+  </text>
+  <text style="fill: #000000;text-anchor:middle;font-size:12.8;font-family:sanserif;font-style:italic;font-weight:normal" x="550" y="257.9">
+    <tspan x="550" y="257.9">json</tspan>
+  </text>
+</svg>
