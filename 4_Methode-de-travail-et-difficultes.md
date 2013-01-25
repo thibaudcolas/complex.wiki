@@ -38,10 +38,6 @@ D2RQ ayant été réécrit entre temps, il a tout de même été nécessaire de 
 
 Quoiqu'il en soit, les trois librairies fonctionnent maintenant de concert et notre dépôt Git contient une version de D2RQ compilée avec Jena 2.7.3.
 
-### Génération de modèles Jena ###
-
-### Volume de données ###
-
 ### bases NoSql ###
 
 Le stockage en bases de données noSQL pose de nombreuses questions : le choix du type de base noSQL ( orienté graphe, orienté clé/valeur, orienté colonne), la manière de structurer les triples pour le stockage dans une telle base, la mise en place d'une interrogation sparql par une liaison avec l'API Jena. Or les solutions existentes, qui permettent de travailler avec Jena, sont peu nombreuses et difficiles à mettre en place.
