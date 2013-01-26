@@ -33,7 +33,7 @@ __Équipe :__
 
 3.2. [Stockage des données](https://github.com/masalthunlass/complex/wiki/3.2_Stockage-des-donnees)
 
-3.3. [Traitement des données](https://github.com/masalthunlass/complex/wiki/3.3_Traitement-des-donnees)
+3.3. [Soumission d'une requête](https://github.com/masalthunlass/complex/wiki/3.3_Soumission -d'une-requete)
 
 3.4. [Interface utilisateur](https://github.com/masalthunlass/complex/wiki/3.4_Interface-utilisateur)
   
