@@ -1,1 +1,0 @@
-Cool tuto -> http://architects.dzone.com/news/storing-and-querying-rdf-data
